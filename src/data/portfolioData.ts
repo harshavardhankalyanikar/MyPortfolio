@@ -75,7 +75,7 @@ export const PROFILE = {
       institution: 'CVR College of Engineering, Ibrahimpatnam',
       degree: 'Bachelor of Technology (B.Tech.) in Artificial Intelligence and Machine Learning',
       period: '2023 – 2027',
-      score: 'CGPA 8.83',
+      score: 'CGPA 8.72',
     },
     {
       institution: 'Narayana Jr College',
