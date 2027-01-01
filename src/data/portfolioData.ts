@@ -109,7 +109,7 @@ export const PROFILE = {
     activeCodingDays: 43,
     dsaSolved: '300+',
     certificationsCount: 9,
-    cgpa: '8.83',
+    cgpa: '8.72',
   },
 };
 
@@ -130,7 +130,7 @@ export const ROLE_PROFILES: Record<RoleKey, RoleProfile> = {
       { label: 'Public GitHub Repos', value: '60' },
       { label: 'Yearly Contributions', value: '199' },
       { label: 'DSA Problems Solved', value: '300+' },
-      { label: 'B.Tech CGPA', value: '8.83' },
+      { label: 'B.Tech CGPA', value: '8.72' },
     ],
   },
   ai: {
@@ -187,7 +187,7 @@ export const ROLE_PROFILES: Record<RoleKey, RoleProfile> = {
       { label: 'DSA Solved', value: '300+' },
       { label: 'Oracle SQL & Design', value: 'Certified' },
       { label: 'Test Suite Pass Rate', value: '245 / 245' },
-      { label: 'B.Tech CGPA', value: '8.83' },
+      { label: 'B.Tech CGPA', value: '8.72' },
     ],
   },
   ml: {
